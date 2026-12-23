@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GPT-Ada — el modelo es cerrado, pero ya puedes usar su método</title>
 <meta name="description" content="GPT-Ada, la IA más potente de OpenAI, no está disponible. Puedes aplicar su método con los modelos que ya tienes. Varios agentes trabajan y una prueba evalúa el resultado.">
 <meta property="og:title" content="GPT-Ada es cerrado. Ya puedes usar su método.">
-<meta property="og:description" content="Varios agentes trabajan y una prueba evalúa el resultado de tu IA. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/gpt-ada/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/gpt-ada/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/gpt-ada/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/gpt-ada/guia/es/">
+<meta property="og:description" content="Varios agentes trabajan y una prueba evalúa el resultado de tu IA. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -288,9 +289,9 @@
 /* só as cenas deste guia */
 .qi{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:6px 0 16px}
 .cj{display:grid;gap:10px}.cj p{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:center;margin:0;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:.93rem}.cj span{color:var(--mut)}.cj i{font:700 .8rem Sora,sans-serif;font-style:normal;padding:.3em .6em;border-radius:6px;border:1px solid var(--dash)}.cj .no{border-color:var(--bad);color:var(--bad)}
-.cp{display:grid;gap:10px}.cp-l{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:center;font-size:.93rem}.cp-l u{display:block;height:14px;border-radius:7px;background:#FACC15;transform:scaleX(.08);transform-origin:left;transition:transform 1.3s}.cp-l.on u{transform:scaleX(1)}.cp-j{padding:14px;border:2px solid #FACC15;border-radius:10px;text-align:center;font:700 .95rem Sora,sans-serif}.cp-f{background:#FACC15;color:#1a1206}
-.cm{display:grid;gap:10px}.cm p{margin:0;padding:11px 14px;border-radius:14px;max-width:86%;font-size:.93rem}.cm-v{justify-self:end;background:#FACC15;color:#1a1206}.cm-i{justify-self:start;background:var(--card);border:1px solid var(--line)}
-.cg{display:block;width:100%;height:auto}.cg line{stroke:var(--dash)}.cg rect{fill:#FACC15}.cg rect.p{fill:var(--mut)}.cg text{font:600 14px Sora,sans-serif;fill:var(--txt)}.cg .g{font-size:18px;font-weight:800}
+.cp{display:grid;gap:10px}.cp-l{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:center;font-size:.93rem}.cp-l u{display:block;height:14px;border-radius:7px;background:#6C67BD;transform:scaleX(.08);transform-origin:left;transition:transform 1.3s}.cp-l.on u{transform:scaleX(1)}.cp-j{padding:14px;border:2px solid #6C67BD;border-radius:10px;text-align:center;font:700 .95rem Sora,sans-serif}.cp-f{background:#6C67BD;color:#0a0a14}
+.cm{display:grid;gap:10px}.cm p{margin:0;padding:11px 14px;border-radius:14px;max-width:86%;font-size:.93rem}.cm-v{justify-self:end;background:#6C67BD;color:#0a0a14}.cm-i{justify-self:start;background:var(--card);border:1px solid var(--line)}
+.cg{display:block;width:100%;height:auto}.cg line{stroke:var(--dash)}.cg rect{fill:#6C67BD}.cg rect.p{fill:var(--mut)}.cg text{font:600 14px Sora,sans-serif;fill:var(--txt)}.cg .g{font-size:18px;font-weight:800}
 .numero b{font-size:1.6rem;white-space:nowrap}
 @media(max-width:420px){.cj p{grid-template-columns:1fr auto}.cj b{grid-column:1}.cp-l{grid-template-columns:112px 1fr}}
 </style>
@@ -300,9 +301,7 @@
   <span class="marca">
     <a class="logo" href="#top">⚖️ GPT-Ada</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">Las 4 piezas</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -399,7 +398,7 @@
 <p class="sub">Probablemente no. El modelo se lanzó el 21 de diciembre de 2026 con un bloqueo para la investigación sobre cómo crear grandes modelos de lenguaje. Anthropic estima que esto afecta a menos del 0,1 % de las sesiones. El bloqueo no va dirigido a quienes usan la IA para programar.</p>
 <div class="duas"><div class="bloco"><h3>Permitido</h3><ul class="lista sim"><li><div><strong>Programar</strong><span>sitios web, apps, automatizaciones.</span></div></li><li><div><strong>Modelos que no son de lenguaje</strong><span>de finanzas, de recomendación y de detección de fraudes.</span></div></li></ul></div>
 <div class="bloco"><h3>Bloqueado</h3><ul class="lista"><li><div><strong>La primera etapa de creación de un modelo de lenguaje</strong><span>los datos, la arquitectura, la escala y las tareas relacionadas, sea cual sea el tamaño del modelo.</span></div></li><li><div><strong>A veces se bloquean otras tareas por error</strong><span>la empresa lo admite. El aviso aparece en pantalla y, en las aplicaciones, la solicitud se deriva a Claude Opus 5.5.</span></div></li></ul></div></div>
-<p class="analogia"><b>Como en el día a día:</b> el taller sigue reparando autos. Solo dejó de enseñar a armar el motor. La lista está en la <a href="https://github.com/inematds/gpt-ada/blob/main/kit/proximo-opus-bloqueia.md" target="_blank" rel="noopener">ficha completa (en portugués)</a>.</p></div>
+<p class="analogia"><b>Como en el día a día:</b> el taller sigue reparando autos. Solo dejó de enseñar a armar el motor. La lista está en la <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/kit/proximo-opus-bloqueia.md" target="_blank" rel="noopener">ficha completa (en portugués)</a>.</p></div>
 <div class="questao"><h3 class="q-tit"><span class="n">3</span>¿Siempre conviene usar más agentes?</h3><img alt="Seis bolígrafos escriben en seis hojas separadas alrededor de un cronómetro" class="qi" height="507" loading="lazy" src="../assets/q-agentes.jpg" width="760"/>
 <p class="sub">No. En nuestra prueba, la IA que trabajó sin juez y sin repartir las tareas también acertó en todo. Lo hizo en menos de una cuarta parte del tiempo. El proyecto era pequeño y estaba bien descrito.</p>
 <div class="duas"><div class="bloco"><h3>Vale la pena</h3><p>Cuando las partes del proyecto pueden avanzar por separado y puedes comprobar el resultado. En nuestra prueba, la ventaja fue poder ver el puntaje y comprobarlo por nuestra cuenta. Aún no lo hemos probado con un proyecto grande.</p></div>
@@ -434,7 +433,7 @@
 <li><p>Lee los casos de prueba del juez antes de dar el sí. Al final, pide el puntaje y prueba un caso que la IA no haya visto.</p></li></ol>
 <div class="pedido"><div class="pedido-barra"><p>El texto es para la IA. Solo cópialo y pégalo.</p><button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button></div>
-<pre id="pedidoTxt">Lee la hoja kit/projeto-com-juiz.md del repositorio https://github.com/inematds/gpt-ada y trabaja conmigo así.
+<pre id="pedidoTxt">Lee la hoja kit/projeto-com-juiz.md del repositorio https://github.com/linnoff88-dev/arckhe-gpt-ada y trabaja conmigo así.
 
 Primero, hazme una pregunta a la vez, con palabras sencillas, para completar la hoja: qué debe quedar listo al final, tres ejemplos del resultado correcto, un caso poco común, qué no puedes cambiar y cuándo parar.
 
@@ -444,9 +443,9 @@ Cuando te dé el sí, ejecuta el juez y anota el puntaje inicial. Divide el proy
 
 Detente cuando todos los casos de prueba pasen, se cumpla el tiempo acordado o hayan pasado 3 intentos sin mejorar el puntaje. Solo di "listo" si pegas la última salida del juez. Dime qué me queda por revisar a mano.</pre></div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
-<div class="cartoes3"><div class="bloco"><h3>¿Solo quieres leer, sin instalar nada?</h3><p class="mut">Abre la hoja <a href="https://github.com/inematds/gpt-ada/blob/main/kit/projeto-com-juiz.md" target="_blank" rel="noopener">Proyecto con juez (en portugués)</a> y la tabla <a href="https://github.com/inematds/gpt-ada/blob/main/kit/publico-ou-fechado.md" target="_blank" rel="noopener">Público o restringido (en portugués)</a>.</p></div>
-<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No necesitas instalar nada. Son archivos de texto. El repositorio está en <a href="https://github.com/inematds/gpt-ada" target="_blank" rel="noopener">github.com/inematds/gpt-ada</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y la prueba están en el <a href="https://github.com/inematds/gpt-ada/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/gpt-ada/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación (en portugués)</a>.</p></div></div>
+<div class="cartoes3"><div class="bloco"><h3>¿Solo quieres leer, sin instalar nada?</h3><p class="mut">Abre la hoja <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/kit/projeto-com-juiz.md" target="_blank" rel="noopener">Proyecto con juez (en portugués)</a> y la tabla <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/kit/publico-ou-fechado.md" target="_blank" rel="noopener">Público o restringido (en portugués)</a>.</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No necesitas instalar nada. Son archivos de texto. El repositorio está en <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-gpt-ada</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y la prueba están en el <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación (en portugués)</a>.</p></div></div>
 </div></div></section>
 
 <section id="video" data-gv-secao hidden><div class="wrap">
@@ -465,28 +464,28 @@ Detente cuando todos los casos de prueba pasen, se cumpla el tiempo acordado o h
 <div class="numero"><b>32 de 32</b><span>en nuestra prueba, ambos superaron también los casos que habíamos reservado y que la IA nunca vio.</span></div>
 <div class="numero"><b>Empate</b><span>en nuestra prueba, Claude Code superó los mismos 49 y 32 casos sin juez. En un proyecto pequeño y bien descrito, el juez permitió verificar el resultado, pero no lo mejoró.</span></div>
 <div class="numero"><b>~70</b><span>agentes a la vez en el proyecto de OpenAI, con 1 ingeniero y en 2 días, según la empresa. No encontramos una verificación independiente.</span></div></div>
-<p class="sub fonte">Prueba del 22 de diciembre de 2026, con la instrucción ya escrita y el juez listo. Hicimos una ronda de cada variante. Codex con juez tardó 67 segundos, Claude Code con juez tardó 224 y Claude Code sin juez tardó 52. <a href="https://github.com/inematds/gpt-ada/blob/main/teste/RESULTADO.md" target="_blank" rel="noopener">Resultado completo (en portugués)</a>. Fuentes: <a href="https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596" target="_blank" rel="noopener">OpenAI</a>, <a href="https://maccus.fr/en/gpt-ada-javascript-engine/" target="_blank" rel="noopener">MACCUS</a>, <a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" target="_blank" rel="noopener">TechCrunch</a> y <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic</a>. <a href="https://github.com/inematds/gpt-ada/blob/main/FONTES.md" target="_blank" rel="noopener">Lista completa (en portugués)</a>.</p></div></section>
+<p class="sub fonte">Prueba del 22 de diciembre de 2026, con la instrucción ya escrita y el juez listo. Hicimos una ronda de cada variante. Codex con juez tardó 67 segundos, Claude Code con juez tardó 224 y Claude Code sin juez tardó 52. <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/teste/RESULTADO.md" target="_blank" rel="noopener">Resultado completo (en portugués)</a>. Fuentes: <a href="https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596" target="_blank" rel="noopener">OpenAI</a>, <a href="https://maccus.fr/en/gpt-ada-javascript-engine/" target="_blank" rel="noopener">MACCUS</a>, <a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" target="_blank" rel="noopener">TechCrunch</a> y <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic</a>. <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/FONTES.md" target="_blank" rel="noopener">Lista completa (en portugués)</a>.</p></div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col"><p class="kicker">Preguntas</p><h2>Preguntas antes de empezar</h2><div class="faq">
 <details><summary>¿Necesito saber programar?</summary><p>Para leer las hojas, no. En la instrucción, explica qué debe cumplirse y la IA escribe la prueba. Si el proyecto es un programa, también lo hace.</p></details>
 <details><summary>¿Sirve para textos y hojas de cálculo?</summary><p>Sirve cuando puedes verificar el resultado: que la suma cuadre, que todos los nombres estén en la lista y que ningún plazo quede en blanco. Lo que depende del gusto lo decides tú.</p></details>
 <details><summary>¿Y si la IA cambia la prueba para aprobarla?</summary><p>La instrucción lo prohíbe, pero compruébalo: guarda una copia del juez fuera de la carpeta y compárala con la versión final. Así sabrás si cambió. Los casos guardados sirven para detectar errores del resultado que el juez dejó pasar.</p></details>
 <details><summary>¿Cuántos agentes uso?</summary><p>Empieza con 2 a 4. Los 70 de OpenAI se usaron en un proyecto enorme, con otro modelo y muchos más recursos informáticos.</p></details>
-<details><summary>Ya uso los modelos GPT-6. ¿Hay algo para mí?</summary><p>Sí. La guía <a href="https://inematds.github.io/gpt62-rende-mais/guia/es/" target="_blank" rel="noopener">GPT-6.2 rinde más</a> ofrece consejos para usar los modelos públicos de OpenAI.</p></details>
+<details><summary>Ya uso los modelos GPT-6. ¿Hay algo para mí?</summary><p>Sí. La guía <a href="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/es/" target="_blank" rel="noopener">GPT-6.2 rinde más</a> ofrece consejos para usar los modelos públicos de OpenAI.</p></details>
 </div></div></div></section>
 
 <section class="fecho"><div class="wrap"><h2>¿Quién decide hoy si el trabajo de tu IA está listo: tú, la IA o una prueba?</h2>
-<p>El kit GPT-Ada es gratis en inema.club, directo en internet.</p>
+<p>El kit GPT-Ada es gratis en arckhe, directo en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="#jeitos">Las 4 piezas</a> · <a href="https://github.com/inematds/gpt-ada/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso) (en portugués)</a> · <a href="https://github.com/inematds/gpt-ada" target="_blank" rel="noopener">El kit en GitHub</a></p></div></section>
+<p class="tresv"><a href="#jeitos">Las 4 piezas</a> · <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso) (en portugués)</a> · <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">El kit en GitHub</a></p></div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>GPT-Ada · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/gpt-ada" target="_blank" rel="noopener">GitHub</a>
+    <span>GPT-Ada · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

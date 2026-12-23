@@ -1,10 +1,10 @@
 # GPT-Ada: o jeito de trabalhar que você já pode usar
 
-[![GPT-Ada: o jeito de trabalhar que você já pode usar](guia/assets/banner.jpg)](https://inematds.github.io/gpt-ada/guia/)
+[![GPT-Ada: o jeito de trabalhar que você já pode usar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guia: **https://inematds.github.io/gpt-ada/guia/**
+📖 Guia: **https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/**
 
 ## O que é
 
@@ -20,11 +20,11 @@ O GPT-Ada, a IA mais forte da OpenAI, só vai para empresas e pesquisadores esco
 
 ## Pedido para colar na IA
 
-> Leia a folha kit/projeto-com-juiz.md do repositório https://github.com/inematds/gpt-ada e trabalhe comigo desse jeito. Primeiro, me faça uma pergunta por vez para preencher a folha. Depois, proponha o juiz com os casos e espere o meu sim antes de construir. Só diga "pronto" colando a última saída do juiz.
+> Leia a folha kit/projeto-com-juiz.md do repositório https://github.com/linnoff88-dev/arckhe-gpt-ada e trabalhe comigo desse jeito. Primeiro, me faça uma pergunta por vez para preencher a folha. Depois, proponha o juiz com os casos e espere o meu sim antes de construir. Só diga "pronto" colando a última saída do juiz.
 
 ## Onde baixar
 
-Não há instalador. O repositório é https://github.com/inematds/gpt-ada.
+Não há instalador. O repositório é https://github.com/linnoff88-dev/arckhe-gpt-ada.
 
 ## O que medimos
 
@@ -35,7 +35,7 @@ Em 22/12/2026, o pedido com juiz passou em 49 de 49 casos visíveis e 32 de 32 g
 ## Instalação técnica
 
 - **Precisa:** Codex ou Claude Code na assinatura. Para repetir o nosso teste, Python 3 e Bash. Não há dependência para instalar.
-- **Baixar:** `git clone https://github.com/inematds/gpt-ada.git`
+- **Baixar:** `git clone https://github.com/linnoff88-dev/arckhe-gpt-ada.git`
 - **Repetir o teste:** copie `teste/projeto/` para uma pasta nova, abra a IA nela, cole `teste/pedido-com-juiz.txt` e, no fim, rode `bash teste/confere.sh <pasta>`.
 - **Placar inicial:** `python3 teste/projeto/juiz.py` mostra 0 de 49, porque o programa ainda não existe.
 - **Arquivos:** `kit/` tem as folhas; `teste/` tem a especificação, o juiz, os casos, os pedidos e o resultado; `guia/` é a página.
@@ -56,4 +56,4 @@ Em 22/12/2026, o pedido com juiz passou em 49 de 49 casos visíveis e 32 de 32 g
 
 Todas as fontes estão em [FONTES.md](FONTES.md). Para montar do zero, veja o [PLAYBOOK.md](PLAYBOOK.md). Licença [MIT](LICENSE). Projeto independente, sem ligação com a OpenAI ou a Anthropic.
 
-Veja também: [GPT-6.2 rende mais](https://github.com/inematds/gpt62-rende-mais), dicas para os modelos públicos da OpenAI.
+Veja também: [GPT-6.2 rende mais](https://github.com/linnoff88-dev/arckhe-gpt62-rende-mais), dicas para os modelos públicos da OpenAI.

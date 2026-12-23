@@ -1,10 +1,10 @@
 # GPT-Ada: a way of working you can use today
 
-[![GPT-Ada: a way of working you can use today](guia/assets/banner-en.jpg)](https://inematds.github.io/gpt-ada/guia/en/)
+[![GPT-Ada: a way of working you can use today](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guide: **https://inematds.github.io/gpt-ada/guia/en/**
+📖 Guide: **https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/en/**
 
 ## What it is
 
@@ -20,11 +20,11 @@ GPT-Ada, OpenAI’s most capable AI, is available only to selected companies and
 
 ## Prompt to paste into your AI
 
-> Read the kit/projeto-com-juiz.md worksheet from the https://github.com/inematds/gpt-ada repository and work with me this way. First, ask me one question at a time to fill out the worksheet. Then propose the judge and its test cases, and wait for my approval before building. Only say “done” when you can paste the judge’s latest output.
+> Read the kit/projeto-com-juiz.md worksheet from the https://github.com/linnoff88-dev/arckhe-gpt-ada repository and work with me this way. First, ask me one question at a time to fill out the worksheet. Then propose the judge and its test cases, and wait for my approval before building. Only say “done” when you can paste the judge’s latest output.
 
 ## Where to download it
 
-There’s no installer. The repository is https://github.com/inematds/gpt-ada.
+There’s no installer. The repository is https://github.com/linnoff88-dev/arckhe-gpt-ada.
 
 ## What we measured
 
@@ -35,7 +35,7 @@ On December 22, 2026, the prompt with a judge passed 49 out of 49 visible cases 
 ## Technical setup
 
 - **Requirements:** A Codex or Claude Code subscription. To reproduce our test, you’ll need Python 3 and Bash. There are no dependencies to install.
-- **Download:** `git clone https://github.com/inematds/gpt-ada.git`
+- **Download:** `git clone https://github.com/linnoff88-dev/arckhe-gpt-ada.git`
 - **Reproduce the test:** Copy `teste/projeto/` to a new folder, start your AI tool in that folder, paste `teste/pedido-com-juiz.txt`, and run `bash teste/confere.sh <folder>` when it finishes.
 - **Starting score:** `python3 teste/projeto/juiz.py` shows 0 out of 49 because the program hasn’t been built yet.
 - **Files:** `kit/` contains the worksheets, `teste/` contains the specification, judge, test cases, prompts, and results, and `guia/` contains the guide page.
@@ -56,4 +56,4 @@ On December 22, 2026, the prompt with a judge passed 49 out of 49 visible cases 
 
 All sources are listed in [FONTES.md](FONTES.md) (in Portuguese). To build from scratch, see [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese). [MIT](LICENSE) license. This is an independent project with no affiliation with OpenAI or Anthropic.
 
-See also: [Get More Out of GPT-6.2](https://github.com/inematds/gpt62-rende-mais), tips for using OpenAI’s public models.
+See also: [Get More Out of GPT-6.2](https://github.com/linnoff88-dev/gpt62-rende-mais), tips for using OpenAI’s public models.

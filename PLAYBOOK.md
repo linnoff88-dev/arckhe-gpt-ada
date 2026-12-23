@@ -1,6 +1,6 @@
 # PLAYBOOK: um projeto com juiz, da pasta vazia ao placar completo
 
-Guia: https://inematds.github.io/gpt-ada/guia/ · Folha: [kit/projeto-com-juiz.md](kit/projeto-com-juiz.md)
+Guia: https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/ · Folha: [kit/projeto-com-juiz.md](kit/projeto-com-juiz.md)
 
 ## 1. O que você vai construir
 

@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GPT-Ada — the model is private, but you can already use its method</title>
 <meta name="description" content="GPT-Ada, OpenAI’s most powerful AI, is private. You can use its method with the models you already have. Several agents do the work, and a test grades the results.">
 <meta property="og:title" content="GPT-Ada is private. You can use its method today.">
-<meta property="og:description" content="Several agents do the work, and a test grades the results. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/gpt-ada/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/gpt-ada/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/gpt-ada/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/gpt-ada/guia/es/">
+<meta property="og:description" content="Several agents do the work, and a test grades the results. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -288,9 +289,9 @@
 /* só as cenas deste guia */
 .qi{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:6px 0 16px}
 .cj{display:grid;gap:10px}.cj p{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:center;margin:0;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:.93rem}.cj span{color:var(--mut)}.cj i{font:700 .8rem Sora,sans-serif;font-style:normal;padding:.3em .6em;border-radius:6px;border:1px solid var(--dash)}.cj .no{border-color:var(--bad);color:var(--bad)}
-.cp{display:grid;gap:10px}.cp-l{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:center;font-size:.93rem}.cp-l u{display:block;height:14px;border-radius:7px;background:#FACC15;transform:scaleX(.08);transform-origin:left;transition:transform 1.3s}.cp-l.on u{transform:scaleX(1)}.cp-j{padding:14px;border:2px solid #FACC15;border-radius:10px;text-align:center;font:700 .95rem Sora,sans-serif}.cp-f{background:#FACC15;color:#1a1206}
-.cm{display:grid;gap:10px}.cm p{margin:0;padding:11px 14px;border-radius:14px;max-width:86%;font-size:.93rem}.cm-v{justify-self:end;background:#FACC15;color:#1a1206}.cm-i{justify-self:start;background:var(--card);border:1px solid var(--line)}
-.cg{display:block;width:100%;height:auto}.cg line{stroke:var(--dash)}.cg rect{fill:#FACC15}.cg rect.p{fill:var(--mut)}.cg text{font:600 14px Sora,sans-serif;fill:var(--txt)}.cg .g{font-size:18px;font-weight:800}
+.cp{display:grid;gap:10px}.cp-l{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:center;font-size:.93rem}.cp-l u{display:block;height:14px;border-radius:7px;background:#6C67BD;transform:scaleX(.08);transform-origin:left;transition:transform 1.3s}.cp-l.on u{transform:scaleX(1)}.cp-j{padding:14px;border:2px solid #6C67BD;border-radius:10px;text-align:center;font:700 .95rem Sora,sans-serif}.cp-f{background:#6C67BD;color:#0a0a14}
+.cm{display:grid;gap:10px}.cm p{margin:0;padding:11px 14px;border-radius:14px;max-width:86%;font-size:.93rem}.cm-v{justify-self:end;background:#6C67BD;color:#0a0a14}.cm-i{justify-self:start;background:var(--card);border:1px solid var(--line)}
+.cg{display:block;width:100%;height:auto}.cg line{stroke:var(--dash)}.cg rect{fill:#6C67BD}.cg rect.p{fill:var(--mut)}.cg text{font:600 14px Sora,sans-serif;fill:var(--txt)}.cg .g{font-size:18px;font-weight:800}
 .numero b{font-size:1.6rem;white-space:nowrap}
 @media(max-width:420px){.cj p{grid-template-columns:1fr auto}.cj b{grid-column:1}.cp-l{grid-template-columns:112px 1fr}}
 </style>
@@ -300,9 +301,7 @@
   <span class="marca">
     <a class="logo" href="#top">⚖️ GPT-Ada</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">The 4 parts</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -399,7 +398,7 @@
 <p class="sub">Probably not. The model came out on December 21, 2026, with a restriction on research into building large language models. Anthropic estimates that this affects less than 0.1% of sessions. You can still use AI to write code.</p>
 <div class="duas"><div class="bloco"><h3>What you can still do</h3><ul class="lista sim"><li><div><strong>Write code</strong><span>Websites, apps, and automation.</span></div></li><li><div><strong>Build models for other tasks</strong><span>Finance, recommendations, and fraud prevention.</span></div></li></ul></div>
 <div class="bloco"><h3>What gets blocked</h3><ul class="lista"><li><div><strong>The first stage of building a language model</strong><span>Data, model design, scale, and related work, for models of any size.</span></div></li><li><div><strong>Sometimes, other work gets blocked by mistake</strong><span>the company acknowledges this. A warning appears on screen, and in apps, the request goes to Claude Opus 5.5.</span></div></li></ul></div></div>
-<p class="analogia"><b>Like in everyday life:</b> The repair shop still fixes cars. It just stopped teaching people how to build an engine. The <a href="https://github.com/inematds/gpt-ada/blob/main/kit/proximo-opus-bloqueia.md" target="_blank" rel="noopener">full guide (in Portuguese)</a> has the list.</p></div>
+<p class="analogia"><b>Like in everyday life:</b> The repair shop still fixes cars. It just stopped teaching people how to build an engine. The <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/kit/proximo-opus-bloqueia.md" target="_blank" rel="noopener">full guide (in Portuguese)</a> has the list.</p></div>
 <div class="questao"><h3 class="q-tit"><span class="n">3</span>Are more agents always better?</h3><img alt="Six pens writing on six separate sheets of paper around a stopwatch" class="qi" height="507" loading="lazy" src="../assets/q-agentes.jpg" width="760"/>
 <p class="sub">No. In our test, a single AI agent got everything right in less than a quarter of the time. It handled the whole task without a judge. The project was small and clearly described.</p>
 <div class="duas"><div class="bloco"><h3>When it’s worth it</h3><p>Use more agents when parts of the project can move forward independently and you can check the result. In our test, the benefit was seeing the scores for ourselves. We haven’t tested a large project yet.</p></div>
@@ -434,7 +433,7 @@
 <li><p>Review the judge’s test cases before you say yes. At the end, ask for the score and try a test case the AI hasn’t seen.</p></li></ol>
 <div class="pedido"><div class="pedido-barra"><p>This prompt is for the AI. Just copy and paste it.</p><button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button></div>
-<pre id="pedidoTxt">Read the worksheet kit/projeto-com-juiz.md in the https://github.com/inematds/gpt-ada repository and follow these steps with me.
+<pre id="pedidoTxt">Read the worksheet kit/projeto-com-juiz.md in the https://github.com/linnoff88-dev/arckhe-gpt-ada repository and follow these steps with me.
 
 First, ask me one question at a time in plain language to fill out the worksheet. Ask what we’ll have at the end, what three correct results look like, what an unusual case might be, what you need to leave alone, and when to stop.
 
@@ -444,9 +443,9 @@ Once I say yes, run the judge and record the starting score. Split the project i
 
 Stop when all the tests pass, when we reach the agreed time limit, or after 3 attempts without a better score. Only say "done" if you paste the judge’s latest output. Tell me what I still need to check by hand.</pre></div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
-<div class="cartoes3"><div class="bloco"><h3>Just want to read it?</h3><p class="mut">Open the <a href="https://github.com/inematds/gpt-ada/blob/main/kit/projeto-com-juiz.md" target="_blank" rel="noopener">Project with a Judge (in Portuguese)</a> worksheet and the <a href="https://github.com/inematds/gpt-ada/blob/main/kit/publico-ou-fechado.md" target="_blank" rel="noopener">Public or restricted (in Portuguese)</a> chart.</p></div>
-<div class="bloco"><h3>Where can you download it?</h3><p class="mut">The worksheets are plain text files you can open directly. Find them at <a href="https://github.com/inematds/gpt-ada" target="_blank" rel="noopener">github.com/inematds/gpt-ada</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/gpt-ada/blob/main/README.en.md" target="_blank" rel="noopener">README</a> has the commands and the test. To build it from scratch, see the <a href="https://github.com/inematds/gpt-ada/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook (in Portuguese)</a>.</p></div></div>
+<div class="cartoes3"><div class="bloco"><h3>Just want to read it?</h3><p class="mut">Open the <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/kit/projeto-com-juiz.md" target="_blank" rel="noopener">Project with a Judge (in Portuguese)</a> worksheet and the <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/kit/publico-ou-fechado.md" target="_blank" rel="noopener">Public or restricted (in Portuguese)</a> chart.</p></div>
+<div class="bloco"><h3>Where can you download it?</h3><p class="mut">The worksheets are plain text files you can open directly. Find them at <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-gpt-ada</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/README.en.md" target="_blank" rel="noopener">README</a> has the commands and the test. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook (in Portuguese)</a>.</p></div></div>
 </div></div></section>
 
 <section id="video" data-gv-secao hidden><div class="wrap">
@@ -465,28 +464,28 @@ Stop when all the tests pass, when we reach the agreed time limit, or after 3 at
 <div class="numero"><b>32 out of 32</b><span>In our test, both also passed all the cases we kept hidden from the AI.</span></div>
 <div class="numero"><b>Tie</b><span>In our test, Claude Code passed the same 49 visible cases and 32 hidden cases without a judge. On this small, clearly described project, the judge confirmed the results. The scores stayed the same.</span></div>
 <div class="numero"><b>~70</b><span>agents ran at a time in OpenAI’s project, which took 2 days with 1 engineer, according to the company. We found no independent verification.</span></div></div>
-<p class="sub fonte">We ran the test on December 22, 2026, with the prompt already filled in and the judge ready. We ran each setup once. Codex with a judge took 67 seconds, Claude Code with a judge took 224 seconds, and Claude Code without a judge took 52 seconds. <a href="https://github.com/inematds/gpt-ada/blob/main/teste/RESULTADO.md" target="_blank" rel="noopener">Full results (in Portuguese)</a>. Sources include <a href="https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596" target="_blank" rel="noopener">OpenAI</a>, <a href="https://maccus.fr/en/gpt-ada-javascript-engine/" target="_blank" rel="noopener">MACCUS</a>, <a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" target="_blank" rel="noopener">TechCrunch</a>, and <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic</a>. <a href="https://github.com/inematds/gpt-ada/blob/main/FONTES.md" target="_blank" rel="noopener">Full source list (in Portuguese)</a>.</p></div></section>
+<p class="sub fonte">We ran the test on December 22, 2026, with the prompt already filled in and the judge ready. We ran each setup once. Codex with a judge took 67 seconds, Claude Code with a judge took 224 seconds, and Claude Code without a judge took 52 seconds. <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/teste/RESULTADO.md" target="_blank" rel="noopener">Full results (in Portuguese)</a>. Sources include <a href="https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596" target="_blank" rel="noopener">OpenAI</a>, <a href="https://maccus.fr/en/gpt-ada-javascript-engine/" target="_blank" rel="noopener">MACCUS</a>, <a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" target="_blank" rel="noopener">TechCrunch</a>, and <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic</a>. <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/FONTES.md" target="_blank" rel="noopener">Full source list (in Portuguese)</a>.</p></div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col"><p class="kicker">Questions</p><h2>Questions before you start</h2><div class="faq">
 <details><summary>Do I need to know how to code?</summary><p>You can read the worksheets without coding. In the prompt, you tell the AI what counts as correct, and the AI writes the test. If the project is a program, the AI writes that too.</p></details>
 <details><summary>Does this work for text and spreadsheets?</summary><p>Yes, when you can check the result. The total adds up, every name is on the list, and every deadline is filled in. You decide what comes down to taste.</p></details>
 <details><summary>What if the AI changes the test so its work passes?</summary><p>The prompt forbids it, but you can check. Keep a copy of the judge outside the project folder and compare the two at the end. That comparison shows whether the judge changed. The test cases you set aside help catch mistakes in the result that the judge missed.</p></details>
 <details><summary>How many agents should I use?</summary><p>Start with 2 to 4. OpenAI used 70 for a huge project with a different model and far more computing power.</p></details>
-<details><summary>I already use GPT-6 models. Is there anything for me?</summary><p>Yes. The <a href="https://inematds.github.io/gpt62-rende-mais/guia/en/" target="_blank" rel="noopener">Get More Out of GPT-6.2</a> guide has tips for using OpenAI’s public models.</p></details>
+<details><summary>I already use GPT-6 models. Is there anything for me?</summary><p>Yes. The <a href="https://linnoff88-dev.github.io/arckhe-gpt-ada/guia/en/" target="_blank" rel="noopener">Get More Out of GPT-6.2</a> guide has tips for using OpenAI’s public models.</p></details>
 </div></div></div></section>
 
 <section class="fecho"><div class="wrap"><h2>Who decides when your AI’s work is ready today: you, the AI, or a test?</h2>
-<p>The GPT-Ada kit is free to use online at inema.club.</p>
+<p>The GPT-Ada kit is free to use online at arckhe.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="#jeitos">The 4 parts</a> · <a href="https://github.com/inematds/gpt-ada/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook) (in Portuguese)</a> · <a href="https://github.com/inematds/gpt-ada" target="_blank" rel="noopener">The kit on GitHub</a></p></div></section>
+<p class="tresv"><a href="#jeitos">The 4 parts</a> · <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook) (in Portuguese)</a> · <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">The kit on GitHub</a></p></div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>GPT-Ada · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/gpt-ada" target="_blank" rel="noopener">GitHub</a>
+    <span>GPT-Ada · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-gpt-ada" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>
